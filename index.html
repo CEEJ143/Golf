@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Available Golf Clubs</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            padding: 20px;
+            margin: 0;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .card h3 {
+            margin: 10px 0 5px;
+        }
+        .card p {
+            margin: 0;
+            color: #555;
+        }
+        .btn {
+            display: block;
+            margin-top: 10px;
+            padding: 8px;
+            background: #2a7fff;
+            color: white;
+            text-align: center;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Available Golf Clubs</h1>
+
+    <div class="grid">
+
+        <!-- SAMPLE CARD 1 -->
+        <div class="card">
+            <img src="club1.jpg" alt="Club Image" />
+            <h3>TaylorMade Stealth Driver</h3>
+            <p>Loft: 10.5°</p>
+            <p>Price: ₱18,000</p>
+        </div>
+
+        <!-- SAMPLE CARD 2 -->
+        <div class="card">
+            <img src="club2.jpg" alt="Club Image" />
+            <h3>Callaway Rogue Iron</h3>
+            <p>7 Iron</p>
+            <p>Price: ₱4,500</p>
+        </div>
+
+        <!-- SAMPLE CARD 3 -->
+        <div class="card">
+            <img src="club3.jpg" alt="Club Image" />
+            <h3>Odyssey Putter</h3>
+            <p>34-inch</p>
+            <p>Price: ₱6,000</p>
+        </div>
+
+    </div>
+</body>
+</html>
